@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+{% block title %}ورود | Shareon{% endblock %}
+{% block content %}
+<div style="min-height:70vh;display:grid;grid-template-columns:1.05fr .95fr;gap:24px;align-items:center">
+  <section class="panel" style="padding:clamp(25px,5vw,52px);max-width:500px;width:100%;margin:auto">
+    <div style="width:54px;height:54px;border-radius:16px;background:#1e3a5f;display:grid;place-items:center;color:#78b5ff;font-size:25px;margin-bottom:25px">↗</div>
+    <p class="muted" style="margin-bottom:8px">به فضای کاری امن خود خوش آمدید</p>
+    <h1 style="font-size:clamp(25px,4vw,34px);margin-bottom:12px">ورود به <span style="color:#60a5fa">Shareon</span></h1>
+    <p class="muted" style="line-height:1.9;margin-bottom:30px">مدیریت و اشتراک‌گذاری فایل‌ها با کنترل دسترسی نقش‌محور</p>
+    <form method="post" style="display:grid;gap:20px">
+      <label>نام کاربری<input class="field" name="username" placeholder="نام کاربری خود را وارد کنید" autocomplete="username" required></label>
+      <label>رمز عبور<input class="field" type="password" name="password" placeholder="رمز عبور" autocomplete="current-password" required></label>
+      <button class="btn" type="submit" style="width:100%;margin-top:5px">ورود به حساب <span style="margin-right:10px">←</span></button>
+    </form>
+    <p style="text-align:center;margin-top:24px;font-size:14px" class="muted">حساب کاربری ندارید؟ <a href="/register">ثبت‌نام کنید</a></p>
+    <div style="margin-top:22px;padding-top:17px;border-top:1px solid #2b3c55;font-size:12px;line-height:1.8" class="muted">حساب مدیر آزمایشی: <b style="color:#cbd9eb">admin</b> / <b style="color:#cbd9eb">Admin123!</b></div>
+  </section>
+  <section style="padding:25px;display:flex;flex-direction:column;justify-content:center">
+    <div style="font-size:clamp(28px,4vw,44px);font-weight:800;line-height:1.5">فایل‌هایت را<br><span style="color:#60a5fa">امن و هوشمند</span><br>به اشتراک بگذار</div>
+    <p class="muted" style="font-size:16px;line-height:2;max-width:440px">Shareon به شما کمک می‌کند فایل‌ها را در فضای سازمانی مدیریت کنید و دسترسی هر کاربر را بر اساس نقش و مجوز مشخص سازید.</p>
+    <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:15px">
+      <div class="panel" style="padding:14px 18px">🔐 <span style="font-size:13px">کنترل دسترسی</span></div>
+      <div class="panel" style="padding:14px 18px">📁 <span style="font-size:13px">مدیریت فایل</span></div>
+      <div class="panel" style="padding:14px 18px">🧾 <span style="font-size:13px">ثبت رویدادها</span></div>
+    </div>
+  </section>
+</div>
+<style>@media(max-width:780px){main>div{grid-template-columns:1fr!important}.navlinks a:nth-child(2){display:none}}</style>
+{% endblock %}
